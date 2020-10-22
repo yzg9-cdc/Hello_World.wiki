@@ -1,0 +1,1 @@
+Sidebar, what does this look like?
